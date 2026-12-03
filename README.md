@@ -19,4 +19,3 @@ Projeto de análise estatística descritiva em Python (`pandas`) para apoiar a e
 ## Estrutura do Repositório
 - `notebook/` — Notebook do Google Colab com o passo a passo da análise.
 - `relatorio/` — Relatório executivo para tomada de decisão.
-- `imagens/` — Boxplot de `valor_pago` por `classe`[cite: 17].
