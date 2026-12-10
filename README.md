@@ -19,6 +19,9 @@ Projeto de análise estatística descritiva em Python (`pandas`) e visualizaçã
 
 ## Dashboard Interativo (Google Sheets)
 Painel consolidado com KPIs principais, comparativos de ticket médio por classe e antecedência e filtro interativo por `classe`:
+- [Acessar planilha interativa no Google Sheets]((https://docs.google.com/spreadsheets/d/1ydTFn4HnTum4eYMVDkb5Z9nWs2ea1FowxJEEwBaNfGQ/edit?usp=sharing))
+
+![Dashboard Comercial](dashboard_sheets.png)
 
 ![Dashboard Comercial](dashboard_sheets.png)
 
